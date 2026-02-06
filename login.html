@@ -1,0 +1,32 @@
+<!-- login.html: Login Page for Dashboards -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohan Physics Academy - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <!-- Same nav -->
+    </header>
+
+    <section class="login">
+        <h1>Login</h1>
+        <form> <!-- Static; for scalability, integrate with Firebase/Auth0 -->
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button type="button" onclick="window.location.href='student-dashboard.html'">Student Login</button>
+            <button type="button" onclick="window.location.href='admin-dashboard.html'">Admin Login</button>
+        </form>
+        <a href="#">Signup</a>
+    </section>
+
+    <footer>
+        <!-- Same -->
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
